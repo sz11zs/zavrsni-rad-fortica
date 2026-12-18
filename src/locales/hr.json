@@ -1,0 +1,178 @@
+{
+  "preskoci": "Preskoči na sadržaj",
+  "nav": {
+    "oznaka": "Glavna navigacija",
+    "otvori": "Otvori izbornik",
+    "zatvori": "Zatvori izbornik",
+    "pocetna": "Početna",
+    "povijest": "Povijest Omiša",
+    "gusari": "Omiški gusari",
+    "kule": "Gusarske kule",
+    "kupiKartu": "Kupi kartu"
+  },
+  "naslovi": {
+    "pocetna": "Tvrđava Fortica – gusarsko srce Omiša",
+    "povijest": "Povijesni razvoj Omiša",
+    "gusari": "Omiški gusari",
+    "kule": "Gusarske kule"
+  },
+  "pocetna": {
+  "heroAlt": "Pogled iz zraka na tvrđavu Forticu na stijeni iznad Omiša",
+  "uvod": "Visoko iznad Omiša, na stijenama Omiške Dinare, već šest stoljeća stoji tvrđava Fortica – nekadašnja straža grada koju osvajači nikada nisu uspjeli slomiti. Popnite se do nje pješice ili via ferratom i nagradit će vas jedan od najljepših pogleda u Dalmaciji: na stari grad, ušće Cetine, more i otoke. Idealan izlet za ljubitelje povijesti, prirode i zalaska sunca.",
+  "visina": "~260 m",
+  "visinaOpis": "nadmorska visina",
+  "izgradena": "15. st.",
+  "izgradenaOpis": "izgrađena",
+  "staze": "2 staze",
+  "stazeOpis": "lagana i zahtjevna",
+  "ferata": "via ferrata",
+  "ferataOpis": "za avanturiste"
+},
+"staze": {
+  "naslov": "Kako doći do Fortice",
+  "uvod": "Odaberi put koji odgovara vašoj kondiciji i iskustvu.",
+  "tezina": "Težina",
+  "polaziste": "Polazište",
+  "trajanje": "Trajanje",
+  "zahtjevna": {
+    "naslov": "Zahtjevna staza",
+    "tezina": "zahtjevno",
+    "polaziste": "parkiralište u Planovu",
+    "trajanje": "40–45 minuta",
+    "opis": "Kratak, ali strm uspon kroz borovu šumu: na manje od kilometra penjete se gotovo do samog vrha na 393 m. Staza izlazi na greben i grebenom vodi do tvrđave. Za planinare s dobrom kondicijom i čvrstom obućom."
+  },
+  "lagana": {
+    "naslov": "Lagana staza",
+    "tezina": "lagano",
+    "polaziste": "vatrogasni dom Omiš",
+    "trajanje": "cca 1 h i 30 minuta",
+    "opis": "Duži, ali blaži uspon: visina se svladava postupno, na oko 3 km puta. Staza vodi otvorenim brdovitim terenom, a veći dio puta čine prirodne kamene stepenice. Prvi dio možete preskočiti – dođite autom do Baučića i krenite odande."
+  },
+  "ferata": {
+    "naslov": "Via ferrata",
+    "tezina": "umjereno",
+    "polaziste": "parkiralište u Planovu",
+    "trajanje": "1 h",
+    "opis": "Osigurani penjački put uz stijenu do same tvrđave. Staza nije zahtjevna, ali bez opreme se ne smije krenuti: potrebni su pojas, kaciga i via ferrata set."
+  }
+},
+"kupnja": {
+  "naslov": "Kupi kartu",
+  "uvod": "Odaberi datum posjeta i broj karata – potvrdu dobivate odmah na e-mail.",
+  "napomena": "*Ovo je studentski projekt. Karte se ne prodaju stvarno.",
+  "cjenik": "Cjenik ulaznica",
+  "odrasli": "Odrasli",
+  "studenti": "Studenti i umirovljenici",
+  "djeca": "Djeca do 12 godina",
+  "gumb": "Odaberi datum i karte"
+},
+"faq": {
+  "naslov": "Česta pitanja",
+  "uspon": {
+    "pitanje": "Koliko traje uspon do tvrđave?",
+    "odgovor": "[UPIŠI ODGOVOR]"
+  },
+  "radnoVrijeme": {
+    "pitanje": "Kada je tvrđava otvorena?",
+    "odgovor": "[UPIŠI ODGOVOR]"
+  },
+  "djeca": {
+    "pitanje": "Mogu li doći s djecom?",
+    "odgovor": "[UPIŠI ODGOVOR]"
+  },
+  "oprema": {
+    "pitanje": "Što trebam ponijeti?",
+    "odgovor": "[UPIŠI ODGOVOR]"
+  }
+},
+"kontakt": {
+  "naslov": "Kontaktirajte nas",
+  "obavezno": "Polja označena zvjezdicom (*) su obavezna.",
+  "ime": "Ime i prezime",
+  "email": "E-mail",
+  "poruka": "Poruka",
+  "gumb": "Pošalji poruku",
+  "greskaIme": "Upišite ime i prezime.",
+  "greskaEmailPrazan": "Upišite e-mail adresu.",
+  "greskaEmailOblik": "E-mail adresa nije ispravna. Primjer: ime@primjer.hr",
+  "greskaPoruka": "Upišite poruku.",
+  "uspjeh": "Hvala! Vaša poruka je zaprimljena."
+},
+  "podnozje": {
+    "oznaka": "Izbornik u podnožju",
+    "projekt": "Studentski projekt · FPMOZ · Josipa Filipović"
+  },
+    "kupnjaProzor": {
+    "zatvori": "Zatvori prozor",
+    "korak": "Korak {broj} od 3",
+    "koraci": {
+      "karte": "Karte",
+      "podaci": "Podaci i plaćanje",
+      "potvrda": "Potvrda"
+    },
+
+    "naslov1": "Odaberite datum i karte",
+    "datum": "Datum posjeta",
+    "odrasli": "Odrasli",
+    "studenti": "Studenti i umirovljenici",
+    "djeca": "Djeca do 12 godina",
+    "besplatno": "besplatno",
+    "smanji": "Smanji broj karata: {vrsta}",
+    "povecaj": "Povećaj broj karata: {vrsta}",
+    "ukupno": "Ukupno",
+    "odustani": "Odustani",
+    "dalje": "Dalje",
+    "greskaDatum": "Odaberite datum posjeta.",
+    "greskaKarte": "Odaberite barem jednu kartu.",
+
+    "naslov2": "Vaši podaci i plaćanje",
+    "karte": "Karte",
+    "kratko": {
+      "odrasli": "odrasli",
+      "studenti": "student",
+      "djeca": "dijete"
+    },
+    "ime": "Ime i prezime",
+    "email": "E-mail",
+    "simulacija": "Simulacija plaćanja.",
+    "simulacijaOpis": "Ovo je studentski projekt – ne upisujte stvarne podatke kartice.",
+    "brojKartice": "Broj kartice",
+    "vrijediDo": "Vrijedi do (MM/GG)",
+    "cvc": "CVC",
+    "natrag": "Natrag",
+    "plati": "Plati {iznos} €",
+    "greskaIme": "Upišite ime i prezime.",
+    "greskaEmail": "Upišite e-mail adresu u obliku ime{'@'}primjer.hr.",
+    "greskaKartica": "Broj kartice ima 16 znamenki.",
+    "greskaVrijedi": "Upišite datum u obliku MM/GG, npr. 12/28.",
+    "greskaCvc": "CVC ima 3 znamenke.",
+
+    "naslov3": "Kupnja je uspješna!",
+    "poslano": "Potvrda i karte poslane su na {email}",
+    "napomena": "Karte pokažite na ulazu u tvrđavu, na mobitelu ili ispisane. Ovo je studentski projekt, pa karte nisu stvarne.",
+    "naPocetnu": "Natrag na početnu"
+  },
+    "pristupacnost": {
+    "otvori": "Otvori izbornik pristupačnosti",
+    "naslov": "Pristupačnost",
+    "precac": "(Alt + A)",
+    "zatvori": "Zatvori izbornik pristupačnosti",
+    "opcije": {
+      "citaj": "Čitaj naglas",
+      "kontrast": "Visoki kontrast",
+      "tamno": "Tamni kontrast",
+      "sivo": "Sivi tonovi",
+      "poveznice": "Naglasi poveznice",
+      "veciTekst": "Veći tekst",
+      "razmak": "Razmak teksta",
+      "visinaRetka": "Visina retka",
+      "bezAnimacija": "Zaustavi animacije",
+      "bezSlika": "Sakrij slike",
+      "disleksija": "Font za disleksiju",
+      "pokazivac": "Veći pokazivač"
+    },
+    "vrati": "Vrati na zadano",
+    "vraceno": "Postavke su vraćene na zadano.",
+    "napomena": "Postavke se pamte na ovom uređaju. Stranica je pristupačna i bez njih."
+  }
+}

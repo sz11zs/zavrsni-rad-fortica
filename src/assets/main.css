@@ -1,0 +1,166 @@
+/* ===== Boje i fontovi iz Figme ===== */
+:root {
+  --navy: #0F2A3D;
+  --terakota: #8E3A22;
+  --krem: #F7F4EE;
+  --obrub: #DDD6C8;
+  --greska: #B3261E;
+  --info: #EAF0F4;
+
+  --font-tekst: 'Atkinson Hyperlegible Next', Arial, sans-serif;
+  --font-naslovi: 'Marcellus', Georgia, serif;
+
+  /* Bootstrap preuzima naše vrijednosti */
+  --bs-body-font-family: var(--font-tekst);
+  --bs-body-color: var(--navy);
+  --bs-body-bg: var(--krem);
+  --bs-link-color: var(--terakota);
+  --bs-link-hover-color: var(--navy);
+}
+
+/* ===== Osnovni tekst ===== */
+html {
+  font-size: 100%; /* 16 px – poštuje postavke korisnika (WCAG 1.4.4) */
+}
+
+body {
+  font-size: 1.125rem; /* 18 px */
+  line-height: 1.5;    /* WCAG 1.4.12 */
+}
+
+h1, h2, h3 {
+  font-family: var(--font-naslovi);
+  line-height: 1.2;
+  color: var(--navy);
+}
+
+/* poveznice su uvijek podcrtane – ne razlikuju se samo bojom (WCAG 1.4.1) */
+a {
+  text-decoration: underline;
+}
+
+/* ===== Vidljiv fokus za tipkovnicu (WCAG 2.4.7) ===== */
+:focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 2px;
+}
+
+/* ===== Smanjeno kretanje (WCAG 2.3.3) ===== */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+/* ===== Skip link: skriven dok ne dobije fokus (WCAG 2.4.1) ===== */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  z-index: 1000;
+  background: var(--navy);
+  color: #fff;
+  padding: 0.75rem 1rem;
+  border-radius: 0 0 8px 8px;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+main:focus {
+  outline: none;
+}
+/* ===== Omotač sadržaja (širina iz Figme) ===== */
+.omotac {
+  width: 100%;
+  max-width: calc(1200px + 2 * 1.25rem); /* 1200 px sadržaja + razmak sa strane */
+  margin-inline: auto;
+  padding-inline: 1.25rem; /* 20 px sa svake strane */
+}
+/* =========================================================
+   PANEL PRISTUPAČNOSTI – svaka opcija dodaje klasu na <html>
+   ========================================================= */
+
+/* Tamni kontrast i Sivi tonovi – filteri se mogu kombinirati */
+html {
+  filter: var(--pp-tamno, ) var(--pp-sivo, );
+}
+
+html.pp-tamno {
+  --pp-tamno: invert(1) hue-rotate(180deg);
+}
+
+/* fotografije se vraćaju u prirodne boje */
+html.pp-tamno img {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+html.pp-sivo {
+  --pp-sivo: grayscale(1);
+}
+
+/* Visoki kontrast – crni tekst na bijeloj podlozi */
+html.pp-kontrast {
+  --navy: #000;
+  --krem: #fff;
+  --terakota: #6e2a17;
+  --bs-body-color: #000;
+  --bs-body-bg: #fff;
+  --bs-link-color: #000;
+  --bs-link-hover-color: #000;
+}
+
+html.pp-kontrast .navbar-fortica {
+  background: #000;
+}
+
+/* Naglasi poveznice – žuta podloga i deblja crta */
+html.pp-poveznice a {
+  background-color: #ffeb3b !important;
+  color: #000 !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: 3px !important;
+}
+
+/* Veći tekst – sve veličine su u rem, pa se povećava cijela stranica */
+html.pp-veciTekst {
+  font-size: 125%;
+}
+
+/* Razmak teksta – vrijednosti iz WCAG 1.4.12 */
+html.pp-razmak body {
+  letter-spacing: 0.12em;
+  word-spacing: 0.16em;
+}
+
+/* Visina retka */
+html.pp-visinaRetka body * {
+  line-height: 2 !important;
+}
+
+/* Zaustavi animacije */
+html.pp-bezAnimacija *,
+html.pp-bezAnimacija *::before,
+html.pp-bezAnimacija *::after {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+
+/* Sakrij slike – mjesto slike ostaje, pa se raspored ne pomiče */
+html.pp-bezSlika img {
+  visibility: hidden;
+}
+
+/* Font za disleksiju */
+html.pp-disleksija * {
+  font-family: 'Lexend', sans-serif !important;
+}
+
+/* Veći pokazivač miša – crna strelica s bijelim obrubom, 48 px */
+html.pp-pokazivac,
+html.pp-pokazivac * {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l16 9-7 2-3 7z' fill='black' stroke='white' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E") 8 4, auto !important;
+}

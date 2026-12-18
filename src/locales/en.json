@@ -1,0 +1,22 @@
+{
+  "preskoci": "Skip to content",
+  "nav": {
+    "oznaka": "Main navigation",
+    "otvori": "Open menu",
+    "zatvori": "Close menu",
+    "pocetna": "Home",
+    "povijest": "History of Omiš",
+    "gusari": "Pirates of Omiš",
+    "kule": "Pirate Towers",
+    "kupiKartu": "Buy ticket"
+  },
+  "naslovi": {
+    "pocetna": "Fortica Fortress – the pirate heart of Omiš",
+    "povijest": "Historical development of Omiš",
+    "gusari": "Pirates of Omiš",
+    "kule": "Pirate Towers"
+  },
+  "pocetna": {
+    "heroAlt": "Aerial view of Fortica fortress on the cliff above Omiš"
+  }
+}
