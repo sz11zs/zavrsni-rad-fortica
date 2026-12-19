@@ -174,5 +174,148 @@
     "vrati": "Vrati na zadano",
     "vraceno": "Postavke su vraćene na zadano.",
     "napomena": "Postavke se pamte na ovom uređaju. Stranica je pristupačna i bez njih."
+  },
+    "povijest": {
+    "heroAlt": "Crtež Omiša iz 1850. godine s obalom, kućama i stijenama Omiške Dinare",
+    "nekad": {
+      "naslov": "Omiš nekad",
+      "odlomci": [
+        "Omiš je grad duge povijesti. Na mjestu današnjeg grada već je u antici postojalo naselje Oneum. Rimski natpisi, nadgrobni spomenici i mramorni portret cara Tiberija, koji se danas čuvaju u Gradskom muzeju, svjedoče da je to bilo važno mjesto.",
+        "U srednjem vijeku Omiš, tada poznat pod imenom Almissa, postaje središte omiških gusara, koji su pod vodstvom knezova Kačića nadzirali plovidbu Jadranom. Nakon Kačića gradom se smjenjuju razni gospodari, a 1444. Omiš priznaje vlast Mletačke Republike. Pod mletačkom upravom razvija se kao vojno i pomorsko naselje zaštićeno zidinama, a stanovnici žive uglavnom od ribarstva.",
+        "U vrijeme osmanskih provala nastala je i legenda o Mili Gojsalić iz susjedne Poljičke republike, samostalne seoske zajednice smještene između Žrnovnice i Cetine, koja je bila stoljetni saveznik Omiša. Prema predaji, 1530. Mila je ušla u osmanski tabor i zapalila skladište baruta, žrtvujući vlastiti život da bi spasila svoj narod. Njezin kip, djelo Ivana Meštrovića, i danas s litice gleda na Omiš i ušće Cetine.",
+        "Padom Venecije 1797. Omiš prelazi pod Habsburšku Monarhiju, nakratko i pod Napoleonovu Francusku, te pod austrijskom upravom ostaje do 1918. Bez nekadašnje strateške važnosti grad u 19. stoljeću nazaduje, pa je 1840. imao tek 761 stanovnika. Novi uspon počinje početkom 20. stoljeća, kad u Omiš dolaze industrija i turizam."
+      ],
+      "poveznica": "Više o gusarima i njihovim utvrdama pročitajte na stranici Omiški gusari"
+    },
+    "danas": {
+      "naslov": "Omiš danas",
+      "odlomci": [
+        "U drugoj polovici 20. stoljeća Omiš postaje i industrijski grad. Tvornica Galeb, osnovana 1951., proslavila se pletenom odjećom i rubljem, a cijela proizvodnja, od pletenja do šivanja, i danas se odvija u Omišu. Na ušću Cetine gotovo je cijelo stoljeće radila tvornica tjestenine Cetina.",
+        "Omiš je poznat i po Festivalu dalmatinskih klapa, koji se održava od 1967. Svako ljeto stare ulice i trgovi postaju pozornica klapske pjesme.",
+        "Danas je Omiš jedno od najtraženijih odredišta srednje Dalmacije. Smješten je između mora i kanjona rijeke Cetine, podno stijena Omiške Dinare, samo dvadesetak kilometara od Splita, pa na jednom mjestu nudi sve: pješčane plaže, rafting i kanuing na Cetini, planinarske staze i via ferratu do Fortice te bogatu povijest koja se osjeća na svakom koraku. Zato ga podjednako vole ljubitelji aktivnog odmora i oni koji traže mirne dane uz more."
+      ]
+    },
+    "galerijaNekad": {
+      "oznaka": "Galerija: Omiš nekad",
+      "slike": [
+        "Stara fotografija Omiša: luka i obala podno planina",
+        "Stara fotografija: kavana s terasom u starom gradu",
+        "Stara razglednica: rijeka Cetina s drvoredom i čamcem",
+        "Stara fotografija: obala i stijene iznad Omiša",
+        "Stara fotografija: terasa kafića na trgu, ljudi sjede za stolovima",
+        "Stara razglednica: kuća okružena drvećem",
+        "Stara razglednica: trg sa stupom i most na Cetini",
+        "Stara fotografija: hotel s terasom podno stijena",
+        "Stara fotografija: uska ulica sa suncobranima i gostima",
+        "Stara fotografija: most na Cetini i grad podno litica",
+        "Stara fotografija: pogled na Omiš i more kroz grane drveta",
+        "opis za povijest-12",
+        "opis za povijest-13",
+        "opis za povijest-14",
+        "opis za povijest-15"
+      ]
+    }
+  },
+    "galerija": {
+    "prethodna": "Prethodna slika",
+    "sljedeca": "Sljedeća slika",
+    "slikaOd": "Slika {broj} od {ukupno}",
+    "prikazi": "Prikaži sliku {broj}"
+  },
+      "galerijaDanas": {
+      "oznaka": "Galerija: Omiš danas",
+      "slike": []
+    },
+     "gusari": {
+    "heroAlt": "Omiški gusari u kostimima na brodu tijekom noćnog uprizorenja gusarske bitke",
+    "uvod": "U 12. i 13. stoljeću malo je imena na Jadranu izazivalo toliki strah kao ime Omiša. Omiški gusari bili su prava pomorska i vojna sila istočnog Jadrana, a njihov grad na ušću Cetine, zaštićen stijenama i rijekom, bio je gotovo neosvojiv. Smatraju se nasljednicima neretvanskih gusara, koji su istim morem vladali nekoliko stoljeća ranije.",
+    "kacici": {
+      "naslov": "Knezovi Kačići",
+      "grbAlt": "Grb knezova Kačića: crveni zmaj s krunom na zlatnom štitu",
+      "odlomci": [
+        "Na čelu omiških gusara stajao je hrvatski plemićki rod Kačića. Prvi poznati omiški knez iz tog roda, Nikola Kačić, spominje se 1167. godine, kad je s Kotorom sklopio ugovor o slobodnoj plovidbi i trgovini. Kačići su ubrzo postali toliko moćni da su vladali područjem od Omiša do Huma i srednjojadranskim otocima, a cijeli kraj i njegove stanovnike prozvali su po sebi, „narodom Kačića“.",
+        "Morem su se mogli sigurno kretati samo oni koji su Omišanima plaćali danak. Na to su pristali Dubrovčani 1190. godine, a početkom 13. stoljeća i Mlečani. Ali svaki mir s omiškim gusarima kratko je trajao."
+      ]
+    },
+    "strijele": {
+      "naslov": "Omiške strijele",
+      "odlomci": [
+        "Tajna uspjeha omiških gusara bili su njihovi brodovi, strijele: mali, brzi brodovi na vesla, plitkoga gaza. Mogli su iznenada napasti velik trgovački brod, a zatim se jednako brzo povući u kanjon Cetine, kamo veći neprijateljski brodovi nisu mogli za njima.",
+        "Ulaz u rijeku dodatno je štitio podvodni zid, Mostina. Nije se vidio s površine, a imao je samo jedan prolaz, prilagođen omiškim brodovima, koji se mogao zatvoriti lancima. Neprijateljski brod koji bi pokušao slijediti gusare jednostavno bi se nasukao."
+      ]
+    },
+    "rat": {
+      "naslov": "Rat s papom i križarima",
+      "odlomci": [
+        "Gusarski napadi pojačali su se kad je vlast u Omišu preuzeo knez Malduh Kačić. Gusari su napadali i križarske brodove koji su plovili prema Svetoj zemlji, pa je papa Honorije III. 1221. godine poslao na Jadran svojeg legata Akoncija da ih obuzda. Dalmatinski gradovi pozvani su u borbu protiv Omišana, koje su optuživali i za herezu. Borbe su trajale do 1226., kad su Omišani poraženi i obećali spaliti svoje brodove. Obećanje nisu dugo održali."
+      ]
+    },
+    "kraj": {
+      "naslov": "Kraj gusarske moći",
+      "odlomci": [
+        "Sredinom 13. stoljeća Omišani su ponovno počeli napadati mletačke brodove. Mletačka Republika poslala je vojsku i 1280. osvojila Omiš. Kačići su tada izgubili vlast nad gradom, a Omiš su preuzeli knezovi Šubići Bribirski. Omišani su i u 14. stoljeću povremeno gusarili, ali to više nije bila ni sjena nekadašnje moći.",
+        "Kad je Omiš 1444. konačno pao pod vlast Venecije, završilo je i razdoblje omiških gusara."
+      ]
+    },
+    "danas": {
+      "naslov": "Gusari danas",
+      "odlomci": [
+        "Gusarska prošlost i danas je dio identiteta Omiša. Svakog ljeta u gradskoj luci uprizoruje se gusarska bitka iz 13. stoljeća: omiški gusari u malim brodovima napadaju veliki mletački brod, a bitku prate tisuće gledatelja.",
+        "Priču o gusarima upoznale su i generacije hrvatskih učenika kroz roman „Omiški gusari“ Alojza Majetića. Riječ je o povijesnom romanu za djecu, koji se čita kao lektira u 6. razredu osnovne škole, a radnja mu je smještena u Dalmaciju krajem 12. i početkom 13. stoljeća."
+      ],
+      "poveznica": "Pročitajte više o utvrdama koje su čuvale gusarski grad na stranici Gusarske kule"
+    },
+    "galerija": {
+      "oznaka": "Galerija: Gusari danas",
+      "slike": [
+        "Omiški gusari u kostimima prolaze ulicom, iza njih publika",
+        "Povorka gusara u crvenim i bijelim kostimima na trgu",
+        "Gusari na brodu osvijetljenom crvenim bakljama tijekom bitke",
+        "Noćna gusarska bitka: mali brodovi napadaju veliki brod u luci",
+        "Plakat Gusarske bitke u Omišu 2015."
+      ]
+    }
+  },
+    "kule": {
+    "heroAlt": "Stara karta Omiša (Almissa) s utvrdama na stijenama iznad grada i ušćem Cetine",
+    "uvod": "Iznad krovova staroga Omiša uzdižu se dvije tvrđave koje su stoljećima čuvale grad: Mirabela, nekadašnja gusarska stražarnica nad samim gradom, i Fortica, utvrda visoko na stijenama Omiške Dinare. Danas su obje omiljeni vidikovci, s pogledom na ušće Cetine, Brački kanal i otoke.",
+    "mirabela": {
+      "naslov": "Mirabela (Peovica)",
+      "odlomci": [
+        "Mirabela je najstarija omiška tvrđava. Sagradili su je u 13. stoljeću knezovi Kačići, u doba najveće moći omiških gusara. Ime Peovica dobila je po predjelu Peovo u kojem se nalazi.",
+        "Čemu je služila gusarima: Mirabela je bila njihova glavna stražarnica. S kule su nadzirali Brački kanal, pa nijedan bogati trgovački brod nije mogao neopaženo proći uz omišku obalu. Kad bi brod ugledali, gusari su s brzim strijelama isplovljavali u napad, a u slučaju opasnosti povlačili su se u sigurnost kanjona Cetine, nad kojim je Mirabela bdjela.",
+        "Kula ima četiri razine i debele kamene zidove, koji su izdržali brojne napade i nevremena. Predaja kaže da su 1537. godine branitelji vikom i pucnjavom toliko zbunili osmansku vojsku da su Osmanlije precijenile njihov broj i povukle se.",
+        "Najteže je stradala 1988. godine, kad je u nju udario grom i gotovo je razorio. Gornji dio kule tada je obnovljen. Danas se do Mirabele stiže kratkom šetnjom iz centra, a na vrh vode strme stepenice i metalne ljestve."
+      ],
+      "galerija": {
+        "oznaka": "Galerija: Mirabela",
+        "slike": [
+          "Opis slike mirabela-01",
+          "Opis slike mirabela-02",
+          "Opis slike mirabela-03",
+          "Opis slike mirabela-04",
+          "Opis slike mirabela-05",
+          "Opis slike mirabela-06"
+        ]
+      }
+    },
+    "fortica": {
+      "naslov": "Fortica (Starigrad)",
+      "odlomci": [
+        "Visoko iznad Mirabele, na vrhu Omiške Dinare, stoji Fortica, koju Omišani zovu i Starigrad. Njezine zidine prate liniju stijene, pa se doima kao da je izrasla iz same planine.",
+        "Čemu je služila: Fortica je sagrađena kasnije, u 15. stoljeću, kad su Omišu najveća prijetnja postale osmanske provale iz zaleđa. Bila je glavna obrana grada s kopnene strane i posljednje utočište stanovnika. S nje se vidi cijeli Brački kanal, otoci Brač, Hvar i Šolta, Poljica i ušće Cetine, pa se s jednog mjesta moglo nadzirati golemo područje na kopnu i moru. Upravo joj se pripisuje zasluga da Osmanlije nikada nisu osvojile Omiš.",
+        "Najviše je stradala u potresu u 18. stoljeću, a kasnije su je oštetili vjetrovi i nevremena. Danas je obnovljena i cilj je planinara i ljubitelja via ferrate."
+      ],
+      "galerija": {
+        "oznaka": "Galerija: Fortica",
+        "slike": [
+          "Opis slike fortica-01",
+          "Opis slike fortica-02",
+          "Opis slike fortica-03",
+          "Pogled s Fortice na Omiš, plažu i more pod oblačnim nebom, u daljini otoci"
+        ]
+      }
+    }
   }
+  
 }
