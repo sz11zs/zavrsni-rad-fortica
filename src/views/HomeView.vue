@@ -305,51 +305,7 @@ h1 {
   padding-bottom: 1rem;
 }
 
-/* Mobitel */
-@media (max-width: 991.98px) {
-  .uvod {
-    padding: 2rem 0;
-  }
 
-  h1 {
-    font-size: 1.75rem;
-  }
-
-  .uvod-tekst {
-    text-align: left;
-  }
-
-  .btn-kupi {
-    width: 100%;
-  }
-
-  .podaci {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 0.75rem;
-  }
-    .staze {
-    padding: 2rem 0;
-  }
-
-  .staze-kartice {
-    grid-template-columns: 1fr;
-  }
-    .kupnja {
-    padding: 2rem 0;
-  }
-
-  .kupnja-raspored {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-  }
-
-  .btn-odaberi {
-    width: 100%;
-  }
-    .faq {
-    padding: 2rem 0;
-  }
-}
 .staze {
   padding: 4rem 0;
 }
@@ -404,5 +360,50 @@ h1 {
 
 .staza-podaci dd {
   margin: 0;
+}
+/* Mobitel */
+@media (max-width: 991.98px) {
+  .uvod {
+    padding: 2rem 0;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  .uvod-tekst {
+    text-align: left;
+  }
+
+  .btn-kupi {
+    width: 100%;
+  }
+
+  .podaci {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+    .staze {
+    padding: 2rem 0;
+  }
+
+  .staze-kartice {
+    grid-template-columns: 1fr;
+  }
+    .kupnja {
+    padding: 2rem 0;
+  }
+
+  .kupnja-raspored {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .btn-odaberi {
+    width: 100%;
+  }
+    .faq {
+    padding: 2rem 0;
+  }
 }
 </style>
