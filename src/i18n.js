@@ -3,8 +3,8 @@ import hr from './locales/hr.json'
 import en from './locales/en.json'
 
 const i18n = createI18n({
-  legacy: false,      // koristimo novi način rada (Composition API)
-  locale: 'hr',       // početni jezik
+  legacy: false,      
+  locale: localStorage.getItem('jezik') || 'hr',
   fallbackLocale: 'hr', // ako prijevod nedostaje, prikaži hrvatski
   messages: { hr, en }
 })

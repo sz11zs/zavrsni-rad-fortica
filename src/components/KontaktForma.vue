@@ -4,7 +4,7 @@
       <h2 id="naslov-kontakt">{{ t('kontakt.naslov') }}</h2>
       <p>{{ t('kontakt.obavezno') }}</p>
 
-      <!-- novalidate: koristimo vlastite, jasnije poruke umjesto zadanih poruka preglednika -->
+      <!novalidate: koristimo vlastite, jasnije poruke umjesto zadanih poruka preglednika>
       <form novalidate @submit.prevent="posalji">
         <div class="polje">
           <label for="ime">{{ t('kontakt.ime') }} *</label>

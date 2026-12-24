@@ -69,20 +69,20 @@
 "faq": {
   "naslov": "Česta pitanja",
   "uspon": {
-    "pitanje": "Koliko traje uspon do tvrđave?",
-    "odgovor": "[UPIŠI ODGOVOR]"
+    "pitanje": "Mogu li kupiti kartu na ulazu?",
+    "odgovor": "Da, kartu možete kupiti na ulazu u tvrđavu ili unaprijed, putem ove stranice."
   },
   "radnoVrijeme": {
     "pitanje": "Kada je tvrđava otvorena?",
-    "odgovor": "[UPIŠI ODGOVOR]"
+    "odgovor": "Tvrđava je otvorena od 1. svibnja do 1. studenog, svaki dan od izlaska sunca. Zatvara se pola sata prije zalaska sunca, kako bi se posjetitelji stigli na vrijeme spustiti u grad."
   },
   "djeca": {
     "pitanje": "Mogu li doći s djecom?",
-    "odgovor": "[UPIŠI ODGOVOR]"
+    "odgovor": "Da, djeca su dobrodošla, a za djecu do 12 godina ulaz je besplatan. Pobrinite se da imaju prikladnu obuću i odjeću te zaštitu od sunca."
   },
   "oprema": {
     "pitanje": "Što trebam ponijeti?",
-    "odgovor": "[UPIŠI ODGOVOR]"
+    "odgovor": "Bocu vode i zaštitu od sunca, poput kape i kreme za sunčanje. Ako se penjete u kasnim popodnevnim satima, ponesite i svjetiljku ili čeonu lampu, za slučaj da vas pri spuštanju uhvati mrak."
   }
 },
 "kontakt": {
@@ -175,8 +175,8 @@
     "vraceno": "Postavke su vraćene na zadano.",
     "napomena": "Postavke se pamte na ovom uređaju. Stranica je pristupačna i bez njih."
   },
-    "povijest": {
-    "heroAlt": "Crtež Omiša iz 1850. godine s obalom, kućama i stijenama Omiške Dinare",
+     "povijest": {
+    "heroAlt": "Pogled s vrha Komorjak na Omiš: ušće Cetine, lukobran, grad i more, u daljini otoci",
     "nekad": {
       "naslov": "Omiš nekad",
       "odlomci": [
@@ -186,14 +186,6 @@
         "Padom Venecije 1797. Omiš prelazi pod Habsburšku Monarhiju, nakratko i pod Napoleonovu Francusku, te pod austrijskom upravom ostaje do 1918. Bez nekadašnje strateške važnosti grad u 19. stoljeću nazaduje, pa je 1840. imao tek 761 stanovnika. Novi uspon počinje početkom 20. stoljeća, kad u Omiš dolaze industrija i turizam."
       ],
       "poveznica": "Više o gusarima i njihovim utvrdama pročitajte na stranici Omiški gusari"
-    },
-    "danas": {
-      "naslov": "Omiš danas",
-      "odlomci": [
-        "U drugoj polovici 20. stoljeća Omiš postaje i industrijski grad. Tvornica Galeb, osnovana 1951., proslavila se pletenom odjećom i rubljem, a cijela proizvodnja, od pletenja do šivanja, i danas se odvija u Omišu. Na ušću Cetine gotovo je cijelo stoljeće radila tvornica tjestenine Cetina.",
-        "Omiš je poznat i po Festivalu dalmatinskih klapa, koji se održava od 1967. Svako ljeto stare ulice i trgovi postaju pozornica klapske pjesme.",
-        "Danas je Omiš jedno od najtraženijih odredišta srednje Dalmacije. Smješten je između mora i kanjona rijeke Cetine, podno stijena Omiške Dinare, samo dvadesetak kilometara od Splita, pa na jednom mjestu nudi sve: pješčane plaže, rafting i kanuing na Cetini, planinarske staze i via ferratu do Fortice te bogatu povijest koja se osjeća na svakom koraku. Zato ga podjednako vole ljubitelji aktivnog odmora i oni koji traže mirne dane uz more."
-      ]
     },
     "galerijaNekad": {
       "oznaka": "Galerija: Omiš nekad",
@@ -206,13 +198,38 @@
         "Stara razglednica: kuća okružena drvećem",
         "Stara razglednica: trg sa stupom i most na Cetini",
         "Stara fotografija: hotel s terasom podno stijena",
-        "Stara fotografija: uska ulica sa suncobranima i gostima",
         "Stara fotografija: most na Cetini i grad podno litica",
         "Stara fotografija: pogled na Omiš i more kroz grane drveta",
-        "opis za povijest-12",
-        "opis za povijest-13",
-        "opis za povijest-14",
-        "opis za povijest-15"
+        "Stara fotografija: terase kafića sa suncobranima na Trgu sv. Mihovila",
+        "Stara fotografija: Trg Stjepana Radića s crkvenim zvonikom i kamenim kućama",
+        "Stara fotografija: kupači na gradskoj plaži podno stijena Omiške Dinare",
+        "Stara fotografija: puna gradska plaža, kupači se sunčaju na ručnicima"
+      ]
+    },
+    "danas": {
+      "naslov": "Omiš danas",
+      "odlomci": [
+        "U drugoj polovici 20. stoljeća Omiš postaje i industrijski grad. Tvornica Galeb, osnovana 1951., proslavila se pletenom odjećom i rubljem, a cijela proizvodnja, od pletenja do šivanja, i danas se odvija u Omišu. Na ušću Cetine gotovo je cijelo stoljeće radila tvornica tjestenine Cetina.",
+        "Omiš je poznat i po Festivalu dalmatinskih klapa, koji se održava od 1967. Svako ljeto stare ulice i trgovi postaju pozornica klapske pjesme.",
+        "Danas je Omiš jedno od najtraženijih odredišta srednje Dalmacije. Smješten je između mora i kanjona rijeke Cetine, podno stijena Omiške Dinare, samo dvadesetak kilometara od Splita, pa na jednom mjestu nudi sve: pješčane plaže, rafting i kanuing na Cetini, planinarske staze i via ferratu do Fortice te bogatu povijest koja se osjeća na svakom koraku. Zato ga podjednako vole ljubitelji aktivnog odmora i oni koji traže mirne dane uz more."
+      ]
+    },
+    "galerijaDanas": {
+      "oznaka": "Galerija: Omiš danas",
+      "slike": [
+        "Novi dio Omiša s novoizgrađenom župnom crkvom sv. Petra apostola",
+        "Pogled na novoizgrađenu luku i šetnicu podno stijena Omiške Dinare",
+        "Pogled na gradsku plažu i Omiš 1980-ih godina",
+        "Izgradnja stambenih zgrada uz Cetinu 1990-ih godina",
+        "Tvornica u Ravnicama, podno planine",
+        "Zalazak sunca nad morem, pogled s Fortice",
+        "Kip Mile Gojsalić, narodne heroine, na litici iznad kanjona Cetine",
+        "Pogled na stari grad s rijeke Cetine",
+        "Ulica i krovovi Omiša, iza grada stijene Omiške Dinare",
+        "Kamene kuće i stabla na trgu u starom gradu",
+        "Trg u starom gradu s velikim stablom u kamenoj gredici",
+        "Večer u starom gradu: puna terasa restorana pod suncobranima",
+        "Gosti za stolovima ispred restorana u starom gradu"
       ]
     }
   },
@@ -222,10 +239,6 @@
     "slikaOd": "Slika {broj} od {ukupno}",
     "prikazi": "Prikaži sliku {broj}"
   },
-      "galerijaDanas": {
-      "oznaka": "Galerija: Omiš danas",
-      "slike": []
-    },
      "gusari": {
     "heroAlt": "Omiški gusari u kostimima na brodu tijekom noćnog uprizorenja gusarske bitke",
     "uvod": "U 12. i 13. stoljeću malo je imena na Jadranu izazivalo toliki strah kao ime Omiša. Omiški gusari bili su prava pomorska i vojna sila istočnog Jadrana, a njihov grad na ušću Cetine, zaštićen stijenama i rijekom, bio je gotovo neosvojiv. Smatraju se nasljednicima neretvanskih gusara, koji su istim morem vladali nekoliko stoljeća ranije.",
@@ -290,12 +303,12 @@
       "galerija": {
         "oznaka": "Galerija: Mirabela",
         "slike": [
-          "Opis slike mirabela-01",
-          "Opis slike mirabela-02",
-          "Opis slike mirabela-03",
-          "Opis slike mirabela-04",
-          "Opis slike mirabela-05",
-          "Opis slike mirabela-06"
+          "Kula Mirabela na stijeni iznad grada, pogled s mosta na Cetini",
+          "Pogled na Mirabelu s Trga sv. Mihovila, u prvom planu ulična svjetiljka",
+          "Kameni put do Mirabele kroz stari grad",
+          "Pogled na Mirabelu s Trga Stjepana Radića, uz zvonik crkve",
+          "Kamene stepenice i ulaz u kulu Mirabelu",
+          "Mirabela noću, osvijetljena iznad grada, pogled s Cetine"
         ]
       }
     },
@@ -309,9 +322,9 @@
       "galerija": {
         "oznaka": "Galerija: Fortica",
         "slike": [
-          "Opis slike fortica-01",
-          "Opis slike fortica-02",
-          "Opis slike fortica-03",
+          "Tvrđava Fortica na vrhu Omiške Dinare, pogled iz zraka",
+          "Pogled s Fortice na Omiš i ušće Cetine",
+          "Pogled s Fortice na Brački kanal i otoke",
           "Pogled s Fortice na Omiš, plažu i more pod oblačnim nebom, u daljini otoci"
         ]
       }

@@ -6,17 +6,328 @@
     "zatvori": "Close menu",
     "pocetna": "Home",
     "povijest": "History of Omiš",
-    "gusari": "Pirates of Omiš",
+    "gusari": "Omiš Pirates",
     "kule": "Pirate Towers",
-    "kupiKartu": "Buy ticket"
+    "kupiKartu": "Buy a ticket"
   },
   "naslovi": {
-    "pocetna": "Fortica Fortress – the pirate heart of Omiš",
-    "povijest": "Historical development of Omiš",
-    "gusari": "Pirates of Omiš",
+    "pocetna": "Fortica Fortress – the Pirate Heart of Omiš",
+    "povijest": "The History of Omiš",
+    "gusari": "Omiš Pirates",
     "kule": "Pirate Towers"
   },
   "pocetna": {
-    "heroAlt": "Aerial view of Fortica fortress on the cliff above Omiš"
+    "heroAlt": "Aerial view of Fortica Fortress on the cliff above Omiš",
+    "uvod": "High above Omiš, on the cliffs of the Omiš Dinara, Fortica Fortress has stood for six centuries – the town's former watchtower that invaders never managed to break. Climb up on foot or via the via ferrata and you will be rewarded with one of the most beautiful views in Dalmatia: over the old town, the mouth of the Cetina River, the sea and the islands. An ideal trip for lovers of history, nature and sunsets.",
+    "visina": "~260 m",
+    "visinaOpis": "above sea level",
+    "izgradena": "15th c.",
+    "izgradenaOpis": "built",
+    "staze": "2 trails",
+    "stazeOpis": "easy and demanding",
+    "ferata": "via ferrata",
+    "ferataOpis": "for adventurers"
+  },
+  "staze": {
+    "naslov": "How to get to Fortica",
+    "uvod": "Choose the route that suits your fitness and experience.",
+    "tezina": "Difficulty",
+    "polaziste": "Starting point",
+    "trajanje": "Duration",
+    "zahtjevna": {
+      "naslov": "Demanding trail",
+      "tezina": "demanding",
+      "polaziste": "car park in Planovo",
+      "trajanje": "40–45 minutes",
+      "opis": "A short but steep climb through pine forest: in less than a kilometre you climb almost to the summit at 393 m. The trail comes out onto the ridge and follows it to the fortress. For hikers in good shape with sturdy footwear."
+    },
+    "lagana": {
+      "naslov": "Easy trail",
+      "tezina": "easy",
+      "polaziste": "Omiš fire station",
+      "trajanje": "approx. 1 h 30 minutes",
+      "opis": "A longer but gentler climb: the height is gained gradually over about 3 km. The trail leads across open, hilly terrain, and most of the way consists of natural stone steps. You can skip the first part – drive to Baučići and start from there."
+    },
+    "ferata": {
+      "naslov": "Via ferrata",
+      "tezina": "moderate",
+      "polaziste": "car park in Planovo",
+      "trajanje": "1 h",
+      "opis": "A protected climbing route along the rock face up to the fortress itself. The route is not difficult, but you must not set off without equipment: you need a harness, a helmet and a via ferrata set."
+    }
+  },
+  "kupnja": {
+    "naslov": "Buy a ticket",
+    "uvod": "Choose the date of your visit and the number of tickets – you will receive a confirmation by e-mail straight away.",
+    "napomena": "*This is a student project. Tickets are not actually sold.",
+    "cjenik": "Ticket prices",
+    "odrasli": "Adults",
+    "studenti": "Students and seniors",
+    "djeca": "Children under 12",
+    "gumb": "Choose date and tickets"
+  },
+  "faq": {
+    "naslov": "Frequently asked questions",
+    "uspon": {
+      "pitanje": "Can I buy a ticket at the entrance?",
+      "odgovor": "Yes, you can buy a ticket at the fortress entrance or in advance on this website."
+    },
+    "radnoVrijeme": {
+      "pitanje": "When is the fortress open?",
+      "odgovor": "The fortress is open from 1 May to 1 November, every day from sunrise. It closes half an hour before sunset, so that visitors have time to get back down to town."
+    },
+    "djeca": {
+      "pitanje": "Can I come with children?",
+      "odgovor": "Yes, children are welcome, and entry is free for children under 12. Make sure they have suitable footwear and clothing, as well as sun protection."
+    },
+    "oprema": {
+      "pitanje": "What should I bring?",
+      "odgovor": "A bottle of water and sun protection, such as a hat and sunscreen. If you climb in the late afternoon, bring a torch or headlamp as well, in case darkness falls on your way down."
+    }
+  },
+  "kontakt": {
+    "naslov": "Contact us",
+    "obavezno": "Fields marked with an asterisk (*) are required.",
+    "ime": "Full name",
+    "email": "E-mail",
+    "poruka": "Message",
+    "gumb": "Send message",
+    "greskaIme": "Enter your full name.",
+    "greskaEmailPrazan": "Enter your e-mail address.",
+    "greskaEmailOblik": "The e-mail address is not valid. Example: name{'@'}example.com",
+    "greskaPoruka": "Enter a message.",
+    "uspjeh": "Thank you! Your message has been received."
+  },
+  "podnozje": {
+    "oznaka": "Footer menu",
+    "projekt": "Student project · FPMOZ · Josipa Filipović"
+  },
+  "kupnjaProzor": {
+    "zatvori": "Close window",
+    "korak": "Step {broj} of 3",
+    "koraci": {
+      "karte": "Tickets",
+      "podaci": "Details and payment",
+      "potvrda": "Confirmation"
+    },
+
+    "naslov1": "Choose date and tickets",
+    "datum": "Date of visit",
+    "odrasli": "Adults",
+    "studenti": "Students and seniors",
+    "djeca": "Children under 12",
+    "besplatno": "free",
+    "smanji": "Decrease number of tickets: {vrsta}",
+    "povecaj": "Increase number of tickets: {vrsta}",
+    "ukupno": "Total",
+    "odustani": "Cancel",
+    "dalje": "Next",
+    "greskaDatum": "Choose the date of your visit.",
+    "greskaKarte": "Choose at least one ticket.",
+
+    "naslov2": "Your details and payment",
+    "karte": "Tickets",
+    "kratko": {
+      "odrasli": "adult",
+      "studenti": "student",
+      "djeca": "child"
+    },
+    "ime": "Full name",
+    "email": "E-mail",
+    "simulacija": "Payment simulation.",
+    "simulacijaOpis": "This is a student project – do not enter real card details.",
+    "brojKartice": "Card number",
+    "vrijediDo": "Expiry date (MM/YY)",
+    "cvc": "CVC",
+    "natrag": "Back",
+    "plati": "Pay {iznos} €",
+    "greskaIme": "Enter your full name.",
+    "greskaEmail": "Enter an e-mail address in the format name{'@'}example.com.",
+    "greskaKartica": "The card number has 16 digits.",
+    "greskaVrijedi": "Enter the date in the format MM/YY, e.g. 12/28.",
+    "greskaCvc": "The CVC has 3 digits.",
+
+    "naslov3": "Purchase successful!",
+    "poslano": "The confirmation and tickets have been sent to {email}",
+    "napomena": "Show your tickets at the fortress entrance, on your phone or printed. This is a student project, so the tickets are not real.",
+    "naPocetnu": "Back to home page"
+  },
+  "pristupacnost": {
+    "otvori": "Open accessibility menu",
+    "naslov": "Accessibility",
+    "precac": "(Alt + A)",
+    "zatvori": "Close accessibility menu",
+    "opcije": {
+      "citaj": "Read aloud",
+      "kontrast": "High contrast",
+      "tamno": "Dark contrast",
+      "sivo": "Greyscale",
+      "poveznice": "Highlight links",
+      "veciTekst": "Larger text",
+      "razmak": "Text spacing",
+      "visinaRetka": "Line height",
+      "bezAnimacija": "Stop animations",
+      "bezSlika": "Hide images",
+      "disleksija": "Dyslexia font",
+      "pokazivac": "Larger cursor"
+    },
+    "vrati": "Reset to default",
+    "vraceno": "Settings have been reset to default.",
+    "napomena": "Settings are saved on this device. The website is accessible without them."
+  },
+  "povijest": {
+    "heroAlt": "View of Omiš from Komorjak peak: the mouth of the Cetina, the breakwater, the town and the sea, with islands in the distance",
+    "nekad": {
+      "naslov": "Omiš in the past",
+      "odlomci": [
+        "Omiš is a town with a long history. A settlement called Oneum already stood on the site of today's town in antiquity. Roman inscriptions, tombstones and a marble portrait of Emperor Tiberius, now kept in the Town Museum, show that it was an important place.",
+        "In the Middle Ages Omiš, then known as Almissa, became the centre of the Omiš pirates, who controlled navigation on the Adriatic under the leadership of the Kačić princes. After the Kačićs, the town changed rulers several times, and in 1444 Omiš accepted the rule of the Republic of Venice. Under Venetian rule it developed as a military and maritime settlement protected by walls, and its inhabitants lived mainly from fishing.",
+        "The legend of Mila Gojsalić also dates from the time of the Ottoman raids. She came from the neighbouring Poljica Republic, an independent rural community between Žrnovnica and the Cetina, which was Omiš's ally for centuries. According to tradition, in 1530 Mila entered the Ottoman camp and set fire to the gunpowder store, sacrificing her own life to save her people. Her statue, the work of Ivan Meštrović, still looks down on Omiš and the mouth of the Cetina from the cliff.",
+        "After the fall of Venice in 1797, Omiš passed to the Habsburg Monarchy, briefly also to Napoleonic France, and remained under Austrian rule until 1918. Having lost its former strategic importance, the town declined in the 19th century, and in 1840 it had only 761 inhabitants. A new rise began at the start of the 20th century, when industry and tourism came to Omiš."
+      ],
+      "poveznica": "Read more about the pirates and their fortifications on the Omiš Pirates page"
+    },
+    "galerijaNekad": {
+      "oznaka": "Gallery: Omiš in the past",
+      "slike": [
+        "Old photograph of Omiš: the harbour and coast below the mountains",
+        "Old photograph: a café with a terrace in the old town",
+        "Old postcard: the Cetina River with a tree-lined bank and a boat",
+        "Old photograph: the coast and cliffs above Omiš",
+        "Old photograph: a café terrace on a square, people sitting at tables",
+        "Old postcard: a house surrounded by trees",
+        "Old postcard: a square with a column and the bridge over the Cetina",
+        "Old photograph: a hotel with a terrace below the cliffs",
+        "Old photograph: the bridge over the Cetina and the town below the cliffs",
+        "Old photograph: view of Omiš and the sea through tree branches",
+        "Old photograph: café terraces with parasols on St Michael's Square",
+        "Old photograph: Stjepan Radić Square with a church bell tower and stone houses",
+        "Old photograph: bathers on the town beach below the cliffs of the Omiš Dinara",
+        "Old photograph: a crowded town beach, bathers sunbathing on towels"
+      ]
+    },
+    "danas": {
+      "naslov": "Omiš today",
+      "odlomci": [
+        "In the second half of the 20th century Omiš also became an industrial town. The Galeb factory, founded in 1951, became famous for its knitwear and underwear, and its entire production, from knitting to sewing, still takes place in Omiš. For almost a century, the Cetina pasta factory operated at the mouth of the Cetina.",
+        "Omiš is also known for the Festival of Dalmatian Klapa, held since 1967. Every summer the old streets and squares become a stage for klapa singing.",
+        "Today Omiš is one of the most popular destinations in central Dalmatia. Set between the sea and the canyon of the Cetina River, below the cliffs of the Omiš Dinara and only about twenty kilometres from Split, it offers everything in one place: sandy beaches, rafting and canoeing on the Cetina, hiking trails and the via ferrata to Fortica, and a rich history that can be felt at every step. That is why it is loved equally by fans of active holidays and by those looking for quiet days by the sea."
+      ]
+    },
+    "galerijaDanas": {
+      "oznaka": "Gallery: Omiš today",
+      "slike": [
+        "The new part of Omiš with the newly built parish church of St Peter the Apostle",
+        "View of the newly built harbour and promenade below the cliffs of the Omiš Dinara",
+        "View of the town beach and Omiš in the 1980s",
+        "Construction of residential buildings along the Cetina in the 1990s",
+        "A factory in Ravnice, below the mountain",
+        "Sunset over the sea, seen from Fortica",
+        "Statue of Mila Gojsalić, a folk heroine, on the cliff above the Cetina canyon",
+        "View of the old town from the Cetina River",
+        "Street and rooftops of Omiš, with the cliffs of the Omiš Dinara behind the town",
+        "Stone houses and trees on a square in the old town",
+        "A square in the old town with a large tree in a stone planter",
+        "Evening in the old town: a busy restaurant terrace under parasols",
+        "Guests at tables in front of a restaurant in the old town"
+      ]
+    }
+  },
+  "galerija": {
+    "prethodna": "Previous image",
+    "sljedeca": "Next image",
+    "slikaOd": "Image {broj} of {ukupno}",
+    "prikazi": "Show image {broj}"
+  },
+  "gusari": {
+    "heroAlt": "Omiš pirates in costume on a ship during a night re-enactment of the pirate battle",
+    "uvod": "In the 12th and 13th centuries few names on the Adriatic inspired as much fear as the name of Omiš. The Omiš pirates were a true naval and military power of the eastern Adriatic, and their town at the mouth of the Cetina, protected by cliffs and the river, was almost impregnable. They are considered the successors of the Neretva pirates, who ruled the same sea a few centuries earlier.",
+    "kacici": {
+      "naslov": "The Kačić princes",
+      "grbAlt": "Coat of arms of the Kačić princes: a red dragon with a crown on a golden shield",
+      "odlomci": [
+        "The Omiš pirates were led by the Croatian noble family of Kačić. The first known prince of Omiš from this family, Nikola Kačić, is mentioned in 1167, when he signed an agreement with Kotor on free navigation and trade. The Kačićs soon became so powerful that they ruled the area from Omiš to Hum and the central Adriatic islands, and named the whole region and its inhabitants after themselves, the “Kačić people”.",
+        "Only those who paid tribute to the people of Omiš could sail safely. The people of Dubrovnik agreed to this in 1190, and the Venetians at the beginning of the 13th century. But every peace with the Omiš pirates was short-lived."
+      ]
+    },
+    "strijele": {
+      "naslov": "The Omiš arrows",
+      "odlomci": [
+        "The secret of the Omiš pirates' success was their ships, the strijele (arrows): small, fast, shallow-draught rowing boats. They could suddenly attack a large merchant ship and then just as quickly withdraw into the Cetina canyon, where larger enemy ships could not follow them.",
+        "The entrance to the river was further protected by an underwater wall, the Mostina. It could not be seen from the surface and had only one passage, suited to the Omiš boats, which could be closed with chains. An enemy ship that tried to follow the pirates would simply run aground."
+      ]
+    },
+    "rat": {
+      "naslov": "War with the Pope and the Crusaders",
+      "odlomci": [
+        "Pirate attacks increased when Prince Malduh Kačić took power in Omiš. The pirates also attacked Crusader ships sailing to the Holy Land, so in 1221 Pope Honorius III sent his legate Aconcius to the Adriatic to rein them in. The Dalmatian towns were called to fight against the people of Omiš, who were also accused of heresy. The fighting lasted until 1226, when the people of Omiš were defeated and promised to burn their ships. They did not keep that promise for long."
+      ]
+    },
+    "kraj": {
+      "naslov": "The end of pirate power",
+      "odlomci": [
+        "In the mid-13th century the people of Omiš again began attacking Venetian ships. The Republic of Venice sent an army and in 1280 conquered Omiš. The Kačićs then lost power over the town, which was taken over by the Šubić princes of Bribir. The people of Omiš occasionally engaged in piracy in the 14th century, but it was no more than a shadow of their former power.",
+        "When Omiš finally fell under Venetian rule in 1444, the era of the Omiš pirates came to an end."
+      ]
+    },
+    "danas": {
+      "naslov": "The pirates today",
+      "odlomci": [
+        "The pirate past is still part of Omiš's identity today. Every summer a 13th-century pirate battle is re-enacted in the town harbour: Omiš pirates in small boats attack a large Venetian ship, watched by thousands of spectators.",
+        "Generations of Croatian pupils have also got to know the story of the pirates through the novel “Omiški gusari” (The Omiš Pirates) by Alojz Majetić. It is a historical novel for children, read as required reading in the 6th grade of primary school, and set in Dalmatia at the end of the 12th and beginning of the 13th century."
+      ],
+      "poveznica": "Read more about the fortifications that guarded the pirate town on the Pirate Towers page"
+    },
+    "galerija": {
+      "oznaka": "Gallery: The pirates today",
+      "slike": [
+        "Omiš pirates in costume walking down a street, with spectators behind them",
+        "A procession of pirates in red and white costumes on a square",
+        "Pirates on a ship lit by red flares during the battle",
+        "Night pirate battle: small boats attack a large ship in the harbour",
+        "Poster for the Pirate Battle in Omiš, 2015"
+      ]
+    }
+  },
+  "kule": {
+    "heroAlt": "Old map of Omiš (Almissa) with fortifications on the cliffs above the town and the mouth of the Cetina",
+    "uvod": "Above the rooftops of old Omiš rise two fortresses that guarded the town for centuries: Mirabela, the former pirate watchtower right above the town, and Fortica, a fortress high on the cliffs of the Omiš Dinara. Today both are popular viewpoints, overlooking the mouth of the Cetina, the Brač Channel and the islands.",
+    "mirabela": {
+      "naslov": "Mirabela (Peovica)",
+      "odlomci": [
+        "Mirabela is the oldest fortress in Omiš. It was built in the 13th century by the Kačić princes, when the Omiš pirates were at the height of their power. It got the name Peovica from the Peovo area where it stands.",
+        "What it meant to the pirates: Mirabela was their main watchtower. From the tower they kept watch over the Brač Channel, so no rich merchant ship could pass along the Omiš coast unnoticed. When they spotted a ship, the pirates set out to attack in their fast strijele, and in times of danger they withdrew to the safety of the Cetina canyon, over which Mirabela kept watch.",
+        "The tower has four levels and thick stone walls that have withstood many attacks and storms. Legend has it that in 1537 the defenders confused the Ottoman army so much with their shouting and gunfire that the Ottomans overestimated their numbers and withdrew.",
+        "It suffered the worst damage in 1988, when it was struck by lightning and almost destroyed. The upper part of the tower was then restored. Today Mirabela can be reached by a short walk from the town centre, and steep stairs and metal ladders lead to the top."
+      ],
+      "galerija": {
+        "oznaka": "Gallery: Mirabela",
+        "slike": [
+          "Mirabela tower on the cliff above the town, seen from the bridge over the Cetina",
+          "View of Mirabela from St Michael's Square, with a street lamp in the foreground",
+          "The stone path to Mirabela through the old town",
+          "View of Mirabela from Stjepan Radić Square, next to the church bell tower",
+          "Stone steps and the entrance to Mirabela tower",
+          "Mirabela at night, lit up above the town, seen from the Cetina"
+        ]
+      }
+    },
+    "fortica": {
+      "naslov": "Fortica (Starigrad)",
+      "odlomci": [
+        "High above Mirabela, at the top of the Omiš Dinara, stands Fortica, which the people of Omiš also call Starigrad. Its walls follow the line of the rock, so it looks as if it has grown out of the mountain itself.",
+        "What it was used for: Fortica was built later, in the 15th century, when Ottoman raids from the hinterland became the greatest threat to Omiš. It was the town's main defence on the landward side and the last refuge of its inhabitants. From it you can see the whole Brač Channel, the islands of Brač, Hvar and Šolta, Poljica and the mouth of the Cetina, so a huge area on land and sea could be watched from a single spot. It is credited with the fact that the Ottomans never conquered Omiš.",
+        "It suffered the most damage in an earthquake in the 18th century, and was later damaged by winds and storms. Today it has been restored and is a destination for hikers and via ferrata enthusiasts."
+      ],
+      "galerija": {
+        "oznaka": "Gallery: Fortica",
+        "slike": [
+          "Fortica Fortress at the top of the Omiš Dinara, aerial view",
+          "View from Fortica of Omiš and the mouth of the Cetina",
+          "View from Fortica of the Brač Channel and the islands",
+          "View from Fortica of Omiš, the beach and the sea under a cloudy sky, with islands in the distance"
+        ]
+      }
+    }
   }
 }

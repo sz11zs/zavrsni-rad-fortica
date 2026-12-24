@@ -22,16 +22,30 @@
         <li><RouterLink to="/omiski-gusari" @click="zatvori">{{ t('nav.gusari') }}</RouterLink></li>
         <li><RouterLink to="/gusarske-kule" @click="zatvori">{{ t('nav.kule') }}</RouterLink></li>
       </ul>
-    <button type="button" class="btn-kupi" @click="otvoriKupnju">{{ t('nav.kupiKartu') }}</button>
+          <div class="nav-desno">
+        <button
+          type="button"
+          class="btn-jezik"
+          :lang="drugiJezik"
+          :aria-label="drugiJezik === 'en' ? 'English' : 'Hrvatski'"
+          @click="locale = drugiJezik"
+        >
+          <Globe :size="20" aria-hidden="true" />
+          {{ drugiJezik.toUpperCase() }}
+        </button>
+        <button type="button" class="btn-kupi" @click="otvoriKupnju">{{ t('nav.kupiKartu') }}</button>
+      </div>
     </nav>
   </header>
 </template>
 
 <script setup>
-import { ref, onMounted, onBeforeUnmount } from 'vue'
+import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { otvoriKupnju } from '../kupnja.js'
-const { t } = useI18n()
+import { Globe } from 'lucide-vue-next'
+const { t, locale } = useI18n()
+const drugiJezik = computed(() => (locale.value === 'hr' ? 'en' : 'hr'))
 
 const otvoren = ref(false)
 const gumbIzbornik = ref(null)
@@ -136,5 +150,27 @@ onBeforeUnmount(() => document.removeEventListener('keydown', naTipku))
     z-index: 10;
     font-size: 1.25rem;
   }
+}
+.nav-desno {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.btn-jezik {
+  min-width: 44px; /* WCAG 2.5.8 */
+  min-height: 44px;
+  padding: 0 0.5rem;
+  border: none;
+  background: none;
+  color: #fff;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.btn-jezik:hover {
+  text-decoration: underline;
 }
 </style>

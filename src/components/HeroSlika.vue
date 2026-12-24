@@ -1,6 +1,6 @@
 <template>
   <div class="hero" :class="{ 'hero-mala': mala }">
-    <img :src="src" :alt="alt" class="hero-img" />
+    <img :src="src" :alt="alt" class="hero-img" :style="{ objectPosition: polozaj }" />
   </div>
 </template>
 
@@ -8,7 +8,8 @@
 defineProps({
   src: { type: String, required: true },
   alt: { type: String, required: true }, // opis slike za čitač zaslona (WCAG 1.1.1)
-  mala: { type: Boolean, default: false } // niža slika za podstranice
+  mala: { type: Boolean, default: false }, // niža slika za podstranice
+  polozaj: { type: String, default: 'center' }
 })
 </script>
 

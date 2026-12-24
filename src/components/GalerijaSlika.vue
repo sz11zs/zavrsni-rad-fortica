@@ -5,10 +5,10 @@
       <img :src="slike[trenutna].src" :alt="slike[trenutna].alt" />
 
       <button type="button" class="strelica lijevo" :aria-label="t('galerija.prethodna')" @click="pomakni(-1)">
-        <ChevronLeft :size="28" aria-hidden="true" />
+        <ArrowLeft :size="24" :stroke-width="3" aria-hidden="true" />
       </button>
       <button type="button" class="strelica desno" :aria-label="t('galerija.sljedeca')" @click="pomakni(1)">
-        <ChevronRight :size="28" aria-hidden="true" />
+        <ArrowRight :size="24" :stroke-width="3" aria-hidden="true" />
       </button>
     </div>
 
@@ -36,7 +36,7 @@
 <script setup>
 import { ref, nextTick } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { ChevronLeft, ChevronRight } from 'lucide-vue-next'
+import { ArrowLeft, ArrowRight } from 'lucide-vue-next'
 
 const props = defineProps({
   slike: { type: Array, required: true }, // [{ src, alt }]
@@ -69,7 +69,6 @@ function pomakni(za) {
 .galerija-glavna {
   position: relative;
   aspect-ratio: 16 / 10;
-  background: #e9e4da;
   border-radius: 8px;
   overflow: hidden;
 }
@@ -88,12 +87,19 @@ function pomakni(za) {
   width: 48px; /* WCAG 2.5.8 */
   height: 48px;
   border-radius: 50%;
-  border: 2px solid var(--navy);
-  background: #fff;
-  color: var(--navy);
+  border: 2px solid #fff; /* bijeli rub – strelica se vidi i na tamnim slikama */
+  background: var(--navy);
+  color: #fff;
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+/* dvostruki prsten fokusa – vidi se na svijetloj i tamnoj slici */
+.strelica:focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 0;
+  box-shadow: 0 0 0 6px #fff;
 }
 
 .strelica.lijevo {

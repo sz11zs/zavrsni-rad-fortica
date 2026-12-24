@@ -18,7 +18,7 @@ import KupnjaProzor from './components/KupnjaProzor.vue'
 import PanelPristupacnosti from './components/PanelPristupacnosti.vue'
 import NavBar from './components/NavBar.vue'
 
-const { t } = useI18n()
+const { t, locale } = useI18n()
 const route = useRoute()
 
 // nakon promjene stranice premjesti fokus na <main>,
@@ -30,5 +30,17 @@ watch(
     await nextTick()
     document.getElementById('sadrzaj')?.focus()
   }
+)
+// pri promjeni jezika: <html lang>, naslov kartice i pamćenje odabira – WCAG 3.1.1
+watch(
+  [locale, () => route.meta.naslov],
+  ([jezik, naslov]) => {
+    document.documentElement.lang = jezik
+    if (naslov) document.title = `${t(naslov)} – Fortica`
+    try {
+      localStorage.setItem('jezik', jezik)
+    } catch {}
+  },
+  { immediate: true }
 )
 </script>
