@@ -161,6 +161,3 @@ function pomakni(za) {
   }
 }
 </style>
-<p class="brojac" aria-live="polite">
-  {{ t('galerija.slikaOd', { broj: trenutna + 1, ukupno: slike.length }) }}
-</p>
