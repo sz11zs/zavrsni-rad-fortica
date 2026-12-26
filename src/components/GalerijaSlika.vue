@@ -1,6 +1,6 @@
 <template>
   <section class="galerija" :aria-label="oznaka">
-    <!-- velika slika sa strelicama -->
+    <!velika slika sa strelicama>
     <div class="galerija-glavna">
       <img :src="slike[trenutna].src" :alt="slike[trenutna].alt" />
 
@@ -12,12 +12,12 @@
       </button>
     </div>
 
-    <!-- brojač – vidljiv svima, a čitač ekrana ga pročita pri svakoj promjeni (WCAG 4.1.3) -->
-    <p class="brojac" aria-live="polite">
-      {{ t('galerija.slikaOd', { broj: trenutna + 1, ukupno: slike.length }) }}
+    <! brojač – vidljiv svima, a čitač ekrana ga pročita pri svakoj promjeni (WCAG 4.1.3)>
+        <p class="brojac" aria-live="polite">
+      {{ t('galerija.slikaOd', { broj: trenutna + 1, ukupno: slike.length }) }}<span class="visually-hidden">: {{ slike[trenutna].alt }}</span>
     </p>
 
-    <!-- sličice -->
+    <!sličice>
     <ul ref="traka" class="slicice">
       <li v-for="(slika, i) in slike" :key="slika.src">
         <button
@@ -161,3 +161,6 @@ function pomakni(za) {
   }
 }
 </style>
+<p class="brojac" aria-live="polite">
+  {{ t('galerija.slikaOd', { broj: trenutna + 1, ukupno: slike.length }) }}
+</p>

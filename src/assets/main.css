@@ -1,6 +1,8 @@
 /* ===== Boje i fontovi iz Figme ===== */
 :root {
   --navy: #0F2A3D;
+  --bs-link-color-rgb: 142, 58, 34;
+  --bs-link-hover-color-rgb: 15, 42, 61;
   --terakota: #8E3A22;
   --krem: #F7F4EE;
   --obrub: #DDD6C8;
