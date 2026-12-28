@@ -147,6 +147,15 @@ function pomakni(za) {
 }
 
 @media (max-width: 575.98px) {
+    .strelica {
+    width: 36px;
+    height: 36px;
+  }
+
+  .strelica svg {
+    width: 18px;
+    height: 18px;
+  }
   .strelica.lijevo {
     left: 0.5rem;
   }

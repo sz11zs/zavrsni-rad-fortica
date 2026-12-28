@@ -19,7 +19,7 @@
   "pocetna": {
   "heroAlt": "Pogled iz zraka na tvrđavu Forticu na stijeni iznad Omiša",
   "uvod": "Visoko iznad Omiša, na stijenama Omiške Dinare, već šest stoljeća stoji tvrđava Fortica – nekadašnja straža grada koju osvajači nikada nisu uspjeli slomiti. Popnite se do nje pješice ili via ferratom i nagradit će vas jedan od najljepših pogleda u Dalmaciji: na stari grad, ušće Cetine, more i otoke. Idealan izlet za ljubitelje povijesti, prirode i zalaska sunca.",
-  "visina": "~260 m",
+  "visina": "393 m",
   "visinaOpis": "nadmorska visina",
   "izgradena": "15. st.",
   "izgradenaOpis": "izgrađena",
@@ -328,7 +328,20 @@
           "Pogled s Fortice na Omiš, plažu i more pod oblačnim nebom, u daljini otoci"
         ]
       }
-    }
+    }   
+  },
+  "izjava": {
+    "naslov": "Izjava o pristupačnosti",
+    "uvod": "Ova mrežna stranica izrađena je u sklopu završnog rada i nastoji biti pristupačna svim korisnicima, uključujući osobe s invaliditetom.",
+    "uskladenostNaslov": "Stanje usklađenosti",
+    "uskladenost": "Stranica je razvijena u skladu sa smjernicama WCAG 2.2, razina AA. Uz to zadovoljava i dio kriterija razine AAA.",
+    "nepristupacnoNaslov": "Nepristupačan sadržaj",
+    "nepristupacno": "Prilikom provjere nisu pronađeni nedostaci u odnosu na razinu AA.",
+    "mogucnostiNaslov": "Dodatne mogućnosti",
+    "mogucnosti": "Na svakoj stranici dostupan je panel pristupačnosti (gumb s ikonom osobe ili kratica Alt + A). U njemu korisnik može uključiti, primjerice, veći tekst, veći razmak slova i redaka, visoki kontrast, font za osobe s disleksijom i čitanje naglas.",
+    "pripremaNaslov": "Priprema izjave",
+    "priprema": "Izjava je pripremljena 28. prosinca 2026. Pristupačnost je provjerena alatom Lighthouse, navigacijom tipkovnicom i čitačem ekrana NVDA.",
+    "povratneNaslov": "Povratne informacije",
+    "povratne": "Ako naiđete na problem s pristupačnošću, javite nam se putem kontakt obrasca na početnoj stranici."
   }
-  
 }

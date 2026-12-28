@@ -328,6 +328,20 @@
           "View from Fortica of Omiš, the beach and the sea under a cloudy sky, with islands in the distance"
         ]
       }
-    }
+    } 
+  },
+    "izjava": {
+    "naslov": "Accessibility statement",
+    "uvod": "This website was created as part of a final thesis and aims to be accessible to all users, including people with disabilities.",
+    "uskladenostNaslov": "Compliance status",
+    "uskladenost": "The website was developed in accordance with WCAG 2.2, level AA. It also meets some level AAA criteria.",
+    "nepristupacnoNaslov": "Non-accessible content",
+    "nepristupacno": "No issues were found in relation to level AA during testing.",
+    "mogucnostiNaslov": "Additional features",
+    "mogucnosti": "An accessibility panel is available on every page (the button with a person icon or the Alt + A shortcut). It lets users turn on, for example, larger text, increased letter and line spacing, high contrast, a dyslexia-friendly font and read aloud.",
+    "pripremaNaslov": "Preparation of this statement",
+    "priprema": "This statement was prepared on 28 December 2026. Accessibility was tested with Lighthouse, keyboard navigation and the NVDA screen reader.",
+    "povratneNaslov": "Feedback",
+    "povratne": "If you encounter an accessibility issue, please contact us via the contact form on the home page."
   }
 }

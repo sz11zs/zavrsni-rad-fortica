@@ -14,7 +14,10 @@
         </nav>
       </div>
 
-      <p class="podnozje-dno">{{ t('podnozje.projekt') }}</p>
+     <p class="podnozje-dno">
+        {{ t('podnozje.projekt') }} ·
+        <RouterLink to="/izjava-o-pristupacnosti">{{ t('izjava.naslov') }}</RouterLink>
+      </p>
     </div>
   </footer>
 </template>
@@ -76,6 +79,9 @@ const { t } = useI18n()
   margin: 2rem 0 0;
   padding-top: 1.5rem;
   font-size: 1rem;
+}
+.podnozje-dno a {
+  color: #fff;
 }
 
 @media (max-width: 991.98px) {

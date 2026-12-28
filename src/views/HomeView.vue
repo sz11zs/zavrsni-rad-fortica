@@ -139,6 +139,7 @@ h1 {
   /* vrijednost (dd) prikazujemo iznad opisa (dt), kao u Figmi */
   display: flex;
   flex-direction: column-reverse;
+    justify-content: center;
   background: #fff;
   border: 1px solid var(--obrub);
   border-radius: 16px;

@@ -21,6 +21,7 @@
         <li><RouterLink to="/povijest-omisa" @click="zatvori">{{ t('nav.povijest') }}</RouterLink></li>
         <li><RouterLink to="/omiski-gusari" @click="zatvori">{{ t('nav.gusari') }}</RouterLink></li>
         <li><RouterLink to="/gusarske-kule" @click="zatvori">{{ t('nav.kule') }}</RouterLink></li>
+        <li class="d-lg-none"><button type="button" class="btn-kupi" @click="kupiIzIzbornika">{{ t('nav.kupiKartu') }}</button></li>
       </ul>
           <div class="nav-desno">
         <button
@@ -33,7 +34,7 @@
           <Globe :size="20" aria-hidden="true" />
           {{ drugiJezik.toUpperCase() }}
         </button>
-        <button type="button" class="btn-kupi" @click="otvoriKupnju">{{ t('nav.kupiKartu') }}</button>
+        <button type="button" class="btn-kupi d-none d-lg-inline-block" @click="otvoriKupnju">{{ t('nav.kupiKartu') }}</button>
       </div>
     </nav>
   </header>
@@ -56,6 +57,12 @@ function prebaci() {
 
 function zatvori() {
   otvoren.value = false
+}
+// Kupnja iz mobilnog izbornika: zatvori izbornik, fokus na hamburger, otvori prozor
+function kupiIzIzbornika() {
+  zatvori()
+  gumbIzbornik.value?.focus()
+  otvoriKupnju({ currentTarget: gumbIzbornik.value })
 }
 
 // Tipka Esc zatvara izbornik i vraća fokus na gumb
@@ -134,6 +141,9 @@ onBeforeUnmount(() => document.removeEventListener('keydown', naTipku))
 
 /* ===== Mobitel (ispod 992 px) ===== */
 @media (max-width: 991.98px) {
+    .navbar-fortica {
+    padding: 0.25rem 0;
+  }
   .nav-popis {
     display: none;
   }
