@@ -238,24 +238,6 @@ h1 {
 .faq-stavka {
   border-bottom: 1px solid var(--navy);
 }
-.faq {
-  padding: 4rem 0;
-}
-
-.faq-omotac {
-  max-width: 800px;
-}
-
-.faq h2 {
-  text-align: center;
-  font-size: 2rem;
-  text-transform: uppercase;
-  margin-bottom: 2rem;
-}
-
-.faq-stavka {
-  border-bottom: 1px solid var(--navy);
-}
 
 .faq-stavka summary {
   display: flex;
@@ -280,7 +262,7 @@ h1 {
   background-color: var(--navy);
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / contain no-repeat;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / contain no-repeat;
-  transition: transform 0.2s;
+  transition: transform 0.4s;
 }
 
 .faq-stavka[open] summary::after {
@@ -290,22 +272,6 @@ h1 {
 .faq-stavka p {
   padding-bottom: 1rem;
 }
-
-/* vlastita strelica koja se okreće kad je pitanje otvoreno */
-.faq-stavka summary::after {
-  content: '↓';
-  font-size: 1.25rem;
-  transition: transform 0.2s;
-}
-
-.faq-stavka[open] summary::after {
-  transform: rotate(180deg);
-}
-
-.faq-stavka p {
-  padding-bottom: 1rem;
-}
-
 
 .staze {
   padding: 4rem 0;
