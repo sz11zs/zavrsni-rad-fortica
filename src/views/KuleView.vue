@@ -1,5 +1,5 @@
 <template>
-  <HeroSlika :src="heroSlika" :alt="t('kule.heroAlt')" mala />
+    <HeroSlika :src="heroSlika" :alt="t('kule.heroAlt')" polozaj="center 85%" />
 
   <div class="omotac">
     <div class="podstranica">

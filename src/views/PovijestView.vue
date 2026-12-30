@@ -1,5 +1,5 @@
 <template>
-    <HeroSlika :src="heroSlika" :alt="t('povijest.heroAlt')" mala polozaj="center 80%" />
+    <HeroSlika :src="heroSlika" :alt="t('povijest.heroAlt')" polozaj="center 80%" />
 
   <div class="omotac">
     <div class="podstranica">
@@ -35,18 +35,18 @@ import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import HeroSlika from '../components/HeroSlika.vue'
 import GalerijaSlika from '../components/GalerijaSlika.vue'
-import heroSlika from '../assets/slike/povijest/povijest-hero.jpeg'
+import heroSlika from '../assets/slike/povijest/povijest-hero.png'
 
 const { t, tm, rt } = useI18n()
 
-// uvezi sve slike povijest-01 ... povijest-11 odjednom, poredane po nazivu
+// uvezi sve slike povijest-01 ... povijest-14 odjednom, poredane po nazivu
 const datoteke = Object.entries(
   import.meta.glob('../assets/slike/povijest/povijest-[0-9]*.jpeg', { eager: true, import: 'default' })
 )
   .sort(([a], [b]) => a.localeCompare(b))
   .map(([, src]) => src)
 
-// svakoj slici pridruži njezin alt tekst iz hr.json (istim redom)
+// svakoj slici pridruži njezin alt tekst iz hr.json ili en.json (istim redom)
 const slikeNekad = computed(() =>
   datoteke.map((src, i) => ({ src, alt: rt(tm('povijest.galerijaNekad.slike')[i]) }))
 )

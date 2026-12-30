@@ -196,10 +196,10 @@
         "Stara fotografija: obala i stijene iznad Omiša",
         "Stara fotografija: terasa kafića na trgu, ljudi sjede za stolovima",
         "Stara razglednica: kuća okružena drvećem",
-        "Stara razglednica: trg sa stupom i most na Cetini",
-        "Stara fotografija: hotel s terasom podno stijena",
-        "Stara fotografija: most na Cetini i grad podno litica",
-        "Stara fotografija: pogled na Omiš i more kroz grane drveta",
+        "Stara razglednica: trg sa stupom srama i stari most na Cetini",
+        "Stara fotografija: hotel Plaža s terasom",
+        "Stara fotografija: novi most na Cetini",
+        "Stara fotografija: pogled na Omiš i more iz Borka",
         "Stara fotografija: terase kafića sa suncobranima na Trgu sv. Mihovila",
         "Stara fotografija: Trg Stjepana Radića s crkvenim zvonikom i kamenim kućama",
         "Stara fotografija: kupači na gradskoj plaži podno stijena Omiške Dinare",
@@ -281,16 +281,16 @@
     "galerija": {
       "oznaka": "Galerija: Gusari danas",
       "slike": [
-        "Omiški gusari u kostimima prolaze ulicom, iza njih publika",
+        "Noćna gusarska bitka: mali brodovi napadaju veliki brod u luci",
+        "Plakat Gusarske bitke u Omišu 2015.",
         "Povorka gusara u crvenim i bijelim kostimima na trgu",
         "Gusari na brodu osvijetljenom crvenim bakljama tijekom bitke",
-        "Noćna gusarska bitka: mali brodovi napadaju veliki brod u luci",
-        "Plakat Gusarske bitke u Omišu 2015."
+        "Omiški gusari u kostimima prolaze ulicom, iza njih publika"
       ]
     }
   },
     "kule": {
-    "heroAlt": "Stara karta Omiša (Almissa) s utvrdama na stijenama iznad grada i ušćem Cetine",
+    "heroAlt": "Stara slika Omiša  sa zidinama i utvrdama na stijenama iznad grada.",
     "uvod": "Iznad krovova staroga Omiša uzdižu se dvije tvrđave koje su stoljećima čuvale grad: Mirabela, nekadašnja gusarska stražarnica nad samim gradom, i Fortica, utvrda visoko na stijenama Omiške Dinare. Danas su obje omiljeni vidikovci, s pogledom na ušće Cetine, Brački kanal i otoke.",
     "mirabela": {
       "naslov": "Mirabela (Peovica)",
