@@ -183,6 +183,7 @@ watch(
 }
 
 .pp-zaglavlje h2 {
+  color: #fff;
   font-family: var(--bs-body-font-family);
   font-size: 1rem;
   font-weight: 700;
@@ -278,13 +279,6 @@ watch(
   border-top: 1px solid #ddd6c8;
   font-size: 0.875rem;
 }
-.pp-zaglavlje h2 {
-  color: #fff;
-  font-family: var(--bs-body-font-family);
-  font-size: 1rem;
-  font-weight: 700;
-  margin: 0;
-}
 
 @media (max-width: 575.98px) {
   .pp-panel {
@@ -294,8 +288,12 @@ watch(
   .pp-precac {
     display: none;
   }
-    .pp-okidac {
-    top: calc(300px + 1rem); /* na mobitelu je slika visoka 300px */
+}
+
+/* ista granica kao u HeroSlika.vue – ispod 992 px slika je visoka 300 px */
+@media (max-width: 991.98px) {
+  .pp-okidac {
+    top: calc(300px - 48px - 0.5rem); /* na donjem rubu naslovne slike */
   }
 }
 </style>

@@ -95,7 +95,7 @@
 <script setup>
 import { useI18n } from 'vue-i18n'
 import HeroSlika from '../components/HeroSlika.vue'
-import heroSlika from '../assets/slike/fortica-hero.png'
+import heroSlika from '../assets/slike/fortica-hero.webp'
 import KontaktForma from '../components/KontaktForma.vue'
 import { otvoriKupnju } from '../kupnja.js'
 const { t } = useI18n()

@@ -22,7 +22,7 @@ import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import HeroSlika from '../components/HeroSlika.vue'
 import GalerijaSlika from '../components/GalerijaSlika.vue'
-import heroSlika from '../assets/slike/kule/kule-hero.jpg'
+import heroSlika from '../assets/slike/kule/kule-hero.webp'
 
 const { t, tm, rt } = useI18n()
 

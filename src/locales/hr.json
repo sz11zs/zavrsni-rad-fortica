@@ -30,7 +30,7 @@
 },
 "staze": {
   "naslov": "Kako doći do Fortice",
-  "uvod": "Odaberi put koji odgovara vašoj kondiciji i iskustvu.",
+  "uvod": "Odaberite put koji odgovara vašoj kondiciji i iskustvu.",
   "tezina": "Težina",
   "polaziste": "Polazište",
   "trajanje": "Trajanje",
@@ -58,7 +58,7 @@
 },
 "kupnja": {
   "naslov": "Kupi kartu",
-  "uvod": "Odaberi datum posjeta i broj karata – potvrdu dobivate odmah na e-mail.",
+  "uvod": "Odaberite datum posjeta i broj karata – potvrdu dobivate odmah na e-mail.",
   "napomena": "*Ovo je studentski projekt. Karte se ne prodaju stvarno.",
   "cjenik": "Cjenik ulaznica",
   "odrasli": "Odrasli",
